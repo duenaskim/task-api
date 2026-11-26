@@ -18,7 +18,7 @@ title, due date, status and priority, so any app can build on top of it.
 
 ## Setup
 ```bash
-git clone <your-repo-url>
+[git clone <your-repo-url>](https://github.com/duenaskim/task-api.git)
 cd task-api
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
